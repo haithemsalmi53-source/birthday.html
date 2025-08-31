@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Sarsortyyy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-image: url('tulips.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #d63384;
+      overflow-x: hidden;
+    }
+
+    .container {
+      background-color: rgba(255, 255, 255, 0.8);
+      padding: 5vw;
+      margin: 5vw auto;
+      width: 90%;
+      border-radius: 6vw;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      font-size: 6vw;
+      margin-top: 20px;
+      animation: flicker 1.5s infinite alternate;
+    }
+
+    @keyframes flicker {
+      0% { opacity: 1; }
+      100% { opacity: 0.7; }
+    }
+
+    #cakeImage {
+      margin-top: 4vw;
+      width: 80%;
+      max-width: 320px;
+      transition: opacity 1s;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+
+    #message {
+      font-size: 5vw;
+      margin-top: 5vw;
+      opacity: 0;
+      transition: opacity 1s ease-in;
+      color: #e60073;
+    }
+
+    .testbutton {
+      font-family: 'Trebuchet MS';
+      color: #050505 !important;
+      font-size: 22px;
+      text-shadow: 3px 9px 9px #DEDEDE;
+      box-shadow: 1px 1px 1px #BEE2F9;
+      padding: 10px 25px;
+      border-radius: 9px;
+      border: 0px solid #3866A3;
+      background: linear-gradient(to top, #FFFFFF, #FF00BB);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .testbutton:hover {
+      color: #000000 !important;
+      background: linear-gradient(to top, #FF00CC, #FFEDFB);
+    }
+
+    .note {
+      margin-top: 4vw;
+      font-size: 4vw;
+      font-style: italic;
+      color: #000;
+    }
+
+    .date {
+      margin-top: 4vw;
+      font-size: 3.5vw;
+      font-style: italic;
+      color: #000;
+    }
+
+    .frame {
+      margin: 6vw auto;
+      padding: 5vw;
+      max-width: 90%;
+      border: 2px dashed rgb(255, 181, 229);
+      border-radius: 4vw;
+      background-color: rgb(255, 131, 220);
+      font-size: 5vw;
+      font-family: 'Brush Script MT', cursive;
+      color: #fff;
+      box-shadow: 0 2px 12px rgb(255, 255, 255);
+    }
+
+    .image-container img {
+      width: 90%;
+      max-width: 380px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #ff9bd4;
+    }
+
+    .section { display: none; }
+    .section.active { display: block; }
+
+    .flash { opacity: 0.5; }
+      <style>
+    /* نخلي page4 يكون flex ويجيب كل شي للوسط */
+    
+    #page4 {
+      display: flex;
+      justify-content: center; /* وسط أفقي */
+      align-items: center;     /* وسط عمودي */
+      height: 100vh;           /* ملأ الشاشة */
+    }
+
+.wrapper {
+  height: 200px;
+  width: 300px;
+  background-color: #3760C9;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.lid {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  border-right: 150px solid transparent;
+  border-bottom: 100px solid transparent;
+  border-left: 150px solid transparent;
+  transform-origin: top;
+  transition: transform 1s;
+}
+
+.lid.one { border-top: 100px solid #658ced; z-index: 3; transform: rotateX(0deg);}
+.lid.two { border-top: 100px solid #3760C9; z-index: 1; transform: rotateX(90deg); }
+
+.envelope { 
+  position: absolute; 
+  height: 100%; 
+  width: 100%; 
+  top: 0; 
+  left: 0; 
+  border-top: 100px solid transparent;
+  border-right: 150px solid #C4DFF0; 
+  border-bottom: 100px solid #C4DFF0; 
+  border-left: 150px solid #a4d4f2; 
+  z-index: 2;
+}
+
+.letter {
+  position: absolute;
+  top: 0;
+  width: 85%;
+  height: 90%;
+  background: url("valentines-online-card.jpg") no-repeat center/cover;
+  border-radius: 8px;
+  z-index: 2;
+  opacity: 0;
+  transition: all 1.5s ease;
+}
+
+.open .lid.one { transform: rotateX(90deg); }
+.open .lid.two { transform: rotateX(180deg); }
+.open .letter { top: -60%; opacity: 1; left: 10%; }
+
+
+    .letter:active { cursor: grabbing; }
+
+    /* ✨ حركة الظهور */
+    .open .lid.one { transform: rotateX(90deg); }
+    .open .lid.two { transform: rotateX(180deg); }
+    .open .letter {
+      top: -60%;   /* تصعد لفوق */
+      left: 10%;
+      opacity: 1;
+      transition: all 1.5s ease;
+    }
+    .envelope-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;   /* يخليه في منتصف طول الصفحة */
+}
+
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 200px;
+}
+
+  </style>
+  </style>
+</head>
+<body>
+
+  <div id="page1" class="section active">
+    <div class="container">
+      <h1>🎂 Blow on it to blow out the candles 🎂</h1>
+      <img id="cakeImage" src="cake_on.png" alt="كعكة مشتعلة">
+      <br>
+      <button class="testbutton" onclick="changeCake()">💨 أطفئ الشموع</button>
+      <audio id="blowSound" src="blow_candle_relistic.mp3"></audio>
+
+      <div id="message">🎉 Happy Birthday Sarsortyyy! 🎉</div>
+      <div class="note">
+        <button class="testbutton" onclick="showPage('page2')">🎁 افتح الهدية</button>
+      </div>
+      <div class="date">01/09/2007</div>
+    </div>
+  </div>
+
+  <div id="page2" class="section">
+    <div class="container">
+      <img src="your-image.jpg" alt="Birthday Couple" style="width: 70%; border-radius: 20px; box-shadow: 0 5px 12px rgb(255, 95, 199); margin-top: 10px;">
+      <div class="frame" style="background: rgb(255, 134, 201); color: #ffffff;">
+        Happy 18th, my beautiful girl
+      </div>
+      <div>
+        <button class="testbutton" onclick="showPage('page1')">↩</button>
+        <button class="testbutton" onclick="showPage('page3')">↪</button>
+      </div>
+    </div>
+  </div>
+
+<div id="page3" class="section">
+  <div class="container" style="display: flex; justify-content: center; align-items: center; height: 100vh;">
+    <div class="wrapper" id="envelope">
+      <div class="lid one"></div>
+      <div class="lid two"></div>
+      <div class="envelope"></div>
+      <div class="letter" id="letter"></div>
+    </div>
+  </div>
+  <button class="testbutton" onclick="showPage('page2')">↩</button>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script>
+    function changeCake() {
+      const img = document.getElementById("cakeImage");
+      const sound = document.getElementById("blowSound");
+      const message = document.getElementById("message");
+
+      sound.play();
+      img.classList.add("flash");
+
+      setTimeout(() => {
+        img.src = "cake_off.png";
+        img.classList.remove("flash");
+        message.style.opacity = 1;
+        confetti({
+          particleCount: 100,
+          spread: 70,
+          origin: { y: 0.6 }
+        });
+      }, 300);
+    }
+
+    function showPage(id) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+  <script>
+  const envelope = document.getElementById("envelope");
+  const letter = document.getElementById("letter");
+
+  envelope.addEventListener("click", () => {
+    envelope.classList.toggle("open");
+  });
+
+  // 🖱️ سحب الرسالة
+  let isDragging = false;
+  let offsetX, offsetY;
+
+  letter.addEventListener("mousedown", (e) => {
+    if (!envelope.classList.contains("open")) return;
+    isDragging = true;
+    offsetX = e.clientX - letter.offsetLeft;
+    offsetY = e.clientY - letter.offsetTop;
+  });
+
+  document.addEventListener("mousemove", (e) => {
+    if (isDragging) {
+      letter.style.left = (e.clientX - offsetX) + "px";
+      letter.style.top = (e.clientY - offsetY) + "px";
+      letter.style.position = "fixed";
+    }
+  });
+
+  document.addEventListener("mouseup", () => {
+    isDragging = false;
+  });
+
+  // 📱 دعم اللمس للموبايل
+  letter.addEventListener("touchstart", (e) => {
+    if (!envelope.classList.contains("open")) return;
+    isDragging = true;
+    offsetX = e.touches[0].clientX - letter.offsetLeft;
+    offsetY = e.touches[0].clientY - letter.offsetTop;
+  });
+
+  document.addEventListener("touchmove", (e) => {
+    if (isDragging) {
+      letter.style.left = (e.touches[0].clientX - offsetX) + "px";
+      letter.style.top = (e.touches[0].clientY - offsetY) + "px";
+      letter.style.position = "fixed";
+    }
+  });
+
+  document.addEventListener("touchend", () => {
+    isDragging = false;
+  });
+</script>
+
+</body>
+</html>
